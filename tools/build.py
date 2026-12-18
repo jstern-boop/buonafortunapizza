@@ -9,7 +9,7 @@ import os
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 NOINDEX = True                      # demo: keep out of Google until launch
-VER = "2"                           # bump to refresh cached CSS/JS
+VER = "3"                           # bump to refresh cached CSS/JS
 
 PHONE = "(631) 567-9600"
 TEL = "+16315679600"
@@ -28,7 +28,7 @@ def photo(pid, w):
 
 PIZZA = "photo-1651978595428-7c4f175219d0"
 SLICE_PHOTO = "photo-1651978595416-f665fd4014ac"
-PASTA = "photo-1674456720401-1557c76bf72c"
+PASTA = "photo-1635264685671-739e75e73e0f"
 
 SPECIALS = [
     ("Tuesday", "Small Pie", "", "9.99"),
@@ -368,7 +368,7 @@ def build_home():
       </ul>
       <div class="ctas"><a class="btn btn-gold" href="tel:{TEL}">Call {PHONE}</a><a class="btn btn-outline-light" href="menu.html#catering">See catering prices</a></div>
     </div>
-    <figure class="photo"><span class="img img-pasta2" role="img" aria-label="A plate of pasta"></span></figure>
+    <figure class="photo"><span class="img img-pasta2" role="img" aria-label="A plate of spaghetti and meatballs"></span></figure>
   </div>
 </section>
 
