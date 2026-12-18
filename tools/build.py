@@ -9,7 +9,7 @@ import os
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 NOINDEX = True                      # demo: keep out of Google until launch
-VER = "1"                           # bump to refresh cached CSS/JS
+VER = "2"                           # bump to refresh cached CSS/JS
 
 PHONE = "(631) 567-9600"
 TEL = "+16315679600"
@@ -448,8 +448,8 @@ def build_menu():
 
 def build_delivery():
     apps = "".join(
-        f'<article class="app"><h3>{e(n)}</h3><p>{e(d)}</p>'
-        f'<a class="btn btn-dark" href="{u}" target="_blank" rel="noopener noreferrer">{e(b)} <span aria-hidden="true">↗</span></a></article>'
+        f'<article class="app app-{n.lower().replace(" ", "")}"><h3>{e(n)}</h3><p>{e(d)}</p>'
+        f'<a class="btn btn-app" href="{u}" target="_blank" rel="noopener noreferrer">{e(b)} <span aria-hidden="true">↗</span></a></article>'
         for n, d, u, b in APPS)
     body = f"""
 <section class="phead">

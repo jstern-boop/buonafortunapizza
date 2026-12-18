@@ -176,6 +176,14 @@ p{margin:0 0 16px}
 .app h3{font-size:24px;margin-bottom:8px}
 .app p{color:var(--ink-2);font-size:15px;flex:1}
 .app .btn{align-self:flex-start}
+/* delivery app buttons in each company's brand color (official badges replace these at launch) */
+.app{border-top:6px solid var(--brand,#1f1a17)}
+.btn-app{background:var(--brand);color:var(--brand-ink,#fff)}
+.btn-app:hover{filter:brightness(.92)}
+.app-slice{--brand:#c9420f}
+.app-doordash{--brand:#d71400}
+.app-ubereats{--brand:#06c167;--brand-ink:#000}
+.app-grubhub{--brand:#f36f00;--brand-ink:#1f1a17}
 .pickup{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--green);color:#eaf6ee;border-radius:24px;padding:36px 40px}
 .pickup h2{color:#fff;font-size:32px;margin-bottom:6px}
 .pickup p{margin:0}
